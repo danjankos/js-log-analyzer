@@ -1,0 +1,12 @@
+{
+  "name": "interview-log-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "使用 Node.js 流式读取访问日志并生成统计报告",
+  "type": "commonjs",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node analyzer.js sample.log",
+    "test": "node --test"
+  }
+}
